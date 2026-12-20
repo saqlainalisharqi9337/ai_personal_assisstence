@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart AI Assistant</title>
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-navy-950 dark:text-slate-100 antialiased selection:bg-blue-500/30">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      window.setTimeout(function () {
+        var root = document.getElementById("root");
+        if (root && root.childElementCount === 0) {
+          root.innerHTML =
+            '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;font-family:Inter,system-ui,sans-serif;background:#020617;color:#e2e8f0;">' +
+            '<div style="max-width:480px;background:#0f172a;border:1px solid #1e293b;border-radius:16px;padding:24px;">' +
+            '<h2 style="margin:0 0 8px;font-size:18px;color:#fff;">Use Vite Dev Server Instead of Go Live</h2>' +
+            '<p style="margin:0 0 16px;font-size:14px;line-height:1.5;color:#94a3b8;">VS Code Live Server (&ldquo;Go Live&rdquo;) serves raw files and cannot compile React JSX or proxy API requests. Open the running Vite app instead:</p>' +
+            '<a href="http://localhost:5173" style="display:inline-block;background:#2563eb;color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;font-size:14px;font-weight:600;">Open Smart AI Assistant (http://localhost:5173)</a>' +
+            '</div></div>';
+        }
+      }, 1200);
+    </script>
+  </body>
+</html>

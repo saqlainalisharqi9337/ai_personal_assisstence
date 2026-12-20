@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+}
+
+.dashboard-main {
+  background:
+    radial-gradient(ellipse at 92% 0%, rgba(59, 130, 246, 0.075), transparent 34rem),
+    radial-gradient(ellipse at 4% 55%, rgba(99, 102, 241, 0.035), transparent 28rem);
+}
+
+.dark .dashboard-main {
+  background:
+    radial-gradient(ellipse at 92% 0%, rgba(59, 130, 246, 0.11), transparent 34rem),
+    radial-gradient(ellipse at 4% 55%, rgba(99, 102, 241, 0.055), transparent 28rem);
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(59, 130, 246, 0.55);
+}
+
+/* Markdown styling inside AI Chat */
+.markdown-body p {
+  margin-bottom: 0.65rem;
+}
+.markdown-body p:last-child {
+  margin-bottom: 0;
+}
+.markdown-body ul,
+.markdown-body ol {
+  margin: 0.45rem 0 0.65rem 1.25rem;
+}
+.markdown-body ul {
+  list-style-type: disc;
+}
+.markdown-body ol {
+  list-style-type: decimal;
+}
+.markdown-body li {
+  margin-bottom: 0.25rem;
+}
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3 {
+  font-weight: 700;
+  margin-top: 0.75rem;
+  margin-bottom: 0.35rem;
+}
+.markdown-body code {
+  font-size: 0.85em;
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.375rem;
+  background-color: rgba(59, 130, 246, 0.14);
+}
+.markdown-body pre {
+  margin: 0.6rem 0;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  overflow-x: auto;
+  background-color: #060d1a;
+  color: #e2e8f0;
+}
+.markdown-body pre code {
+  background: transparent;
+  padding: 0;
+}
+.markdown-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.65rem 0;
+  font-size: 0.875rem;
+}
+.markdown-body th,
+.markdown-body td {
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+}
